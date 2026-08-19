@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redundancy Calculator Ireland 2026 — Statutory Redundancy Pay</title>
+<meta name="description" content="Calculate your statutory redundancy pay in Ireland for 2026: 2 weeks' pay per year of service plus 1 bonus week, capped at €600/week. Free, instant, no sign-up.">
+<meta name="keywords" content="redundancy calculator ireland, statutory redundancy calculator ireland, redundancy pay calculator ireland, redundancy calculator ireland 2026, statutory redundancy pay ireland">
+<link rel="canonical" href="https://irishpaycalculator.com/redundancy/">
+<meta property="og:title" content="Redundancy Calculator Ireland 2026 — Statutory Redundancy Pay">
+<meta property="og:description" content="2 weeks per year of service + 1 bonus week, capped at €600/week. Free, instant.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://irishpaycalculator.com/redundancy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Irish Statutory Redundancy Calculator 2026",
+      "url": "https://irishpaycalculator.com/redundancy/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "areaServed": "IE",
+      "author": { "@id": "https://irishpaycalculator.com/#org" },
+      "publisher": { "@id": "https://irishpaycalculator.com/#org" },
+      "dateModified": "2026-08-18"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://irishpaycalculator.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Redundancy Calculator", "item": "https://irishpaycalculator.com/redundancy/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How is statutory redundancy pay calculated in Ireland?", "acceptedAnswer": { "@type": "Answer", "text": "Statutory redundancy pay in Ireland is 2 weeks' pay for every complete year of service, plus one additional bonus week. Weekly pay used in the calculation is capped at €600, even if your actual weekly pay is higher — so the maximum weekly figure used is always €600, giving an effective annual cap of €31,200 for the pay-rate part of the calculation." } },
+        { "@type": "Question", "name": "Do I qualify for statutory redundancy in Ireland?", "acceptedAnswer": { "@type": "Answer", "text": "You need at least 104 weeks (2 years) of continuous service with the same employer to qualify for statutory redundancy in Ireland. Every complete year of service after age 16 counts towards the calculation." } },
+        { "@type": "Question", "name": "Is statutory redundancy pay taxed in Ireland?", "acceptedAnswer": { "@type": "Answer", "text": "No. Statutory redundancy payments are fully exempt from income tax, USC and PRSI in Ireland. Additional ex-gratia (enhanced) redundancy payments above the statutory amount may be partly taxable — that is not covered by this calculator." } },
+        { "@type": "Question", "name": "What is the weekly pay cap for redundancy calculations in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "€600 per week. If your actual gross weekly pay is higher than €600, the calculation still only uses €600 as the weekly figure. There is no separate cap on years of service." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--brand:#2b7a4b;--brand-dark:#1e5a37;--gold:#d4a017;--text:#1a1a1a;--muted:#5a6472;--border:#e1e5ea;--bg:#f7f9fb;--radius:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.55}
+.container{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding-top:36px;padding-bottom:36px}
+header a{color:#fff;opacity:.9;text-decoration:none;font-size:.9rem}
+header h1{font-size:1.7rem;margin-top:10px;margin-bottom:8px}
+header p{opacity:.92;max-width:640px}
+main{padding-top:32px;padding-bottom:32px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px}
+label{display:block;font-weight:600;font-size:.88rem;margin-bottom:6px;margin-top:14px}
+input[type=number]{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:8px;font-size:1rem}
+button.calc-btn{margin-top:18px;width:100%;padding:13px;background:var(--brand);color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer}
+button.calc-btn:hover{background:var(--brand-dark)}
+.result{margin-top:20px;display:none}
+.result.show{display:block}
+.result-hero{text-align:center;padding:18px;background:var(--bg);border-radius:8px;margin-bottom:14px}
+.result-hero .amount{font-size:2rem;font-weight:800;color:var(--brand-dark)}
+.result-hero .amount-label{font-size:.85rem;color:var(--muted);margin-top:4px}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.result-grid .stat{background:var(--bg);border-radius:8px;padding:12px}
+.result-grid .stat .val{font-weight:700;font-size:1.05rem}
+.result-grid .stat .lbl{font-size:.78rem;color:var(--muted)}
+.result-note{font-size:.85rem;color:var(--muted);margin-top:12px;padding:10px;background:#fff8e6;border-left:3px solid var(--gold);border-radius:4px}
+.disclaimer-banner{font-size:.82rem;color:var(--muted);background:var(--bg);border-radius:8px;padding:10px 14px;margin-bottom:18px}
+.cross-link{padding:12px 14px;background:#eef6f0;border-radius:8px;margin-bottom:10px;font-size:.92rem}
+.cross-link a{color:var(--brand-dark);font-weight:600;text-decoration:none}
+h2{font-size:1.35rem;margin-bottom:12px;margin-top:8px}
+p{margin-bottom:10px}
+.eeat-section{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px}
+table.const-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.88rem}
+table.const-table th,table.const-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border)}
+table.const-table th{background:var(--bg)}
+.overflow-wrap{overflow-x:auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:14px 0;font-weight:700;font-size:.98rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand)}
+.faq-q.open::after{content:"−"}
+.faq-a{display:none;padding-bottom:14px;color:var(--muted);font-size:.92rem}
+.faq-a.open{display:block}
+footer{text-align:center;padding:32px 20px;font-size:.85rem;color:var(--muted)}
+footer a{color:var(--brand-dark)}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="/">← Irish Pay Calculator</a>
+    <h1>🇮🇪 Redundancy Calculator Ireland 2026</h1>
+    <p>Statutory redundancy pay: 2 weeks per year of service + 1 bonus week, capped at €600/week. Free, instant, tax-free.</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="disclaimer-banner">⚠️ Estimate only — not legal advice. Statutory minimum only; your contract or an ex-gratia offer may be higher.</div>
+
+  <div class="card">
+    <h2 style="margin-top:0;">Statutory redundancy calculator</h2>
+    <label for="r-weekly">Gross weekly pay (€)</label>
+    <input type="number" id="r-weekly" placeholder="e.g. 850" min="0">
+    <label for="r-years">Complete years of service</label>
+    <input type="number" id="r-years" placeholder="e.g. 10" min="0" step="1">
+    <button class="calc-btn" onclick="runRedundancy()">Calculate redundancy pay</button>
+    <div class="result" id="r-result"></div>
+  </div>
+
+  <p class="cross-link">💶 Need your regular take-home pay too? Try our <a href="/">Irish salary calculator →</a></p>
+  <p class="cross-link">🧾 Self-employed or a contractor? Try our <a href="/self-employed-tax/">self-employed tax calculator →</a></p>
+
+  <div class="eeat-section">
+    <h2>How this calculator works — formula &amp; sources</h2>
+    <p><em>Source: Workplace Relations Commission (WRC) · Citizensinformation.ie · Deterministic calculation.</em></p>
+    <div class="overflow-wrap">
+    <table class="const-table">
+      <thead><tr><th>Constant</th><th>2026 value</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Formula</td><td>2 weeks' pay × years of service + 1 bonus week</td><td>WRC</td></tr>
+        <tr><td>Weekly pay cap</td><td>€600 (used even if actual pay is higher)</td><td>gov.ie</td></tr>
+        <tr><td>Minimum qualifying service</td><td>104 weeks (2 years) continuous</td><td>Citizensinformation.ie</td></tr>
+        <tr><td>Tax treatment</td><td>Fully exempt: income tax, USC, PRSI</td><td>Revenue.ie</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="result-note">Formula: (2 × years of service + 1) × min(weekly pay, €600).</div>
+  </div>
+
+  <div class="eeat-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How is statutory redundancy pay calculated in Ireland?</button>
+      <div class="faq-a">2 weeks' pay for every complete year of service, plus one additional bonus week. Weekly pay used is capped at €600 even if your actual pay is higher.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do I qualify for statutory redundancy in Ireland?</button>
+      <div class="faq-a">You need at least 104 weeks (2 years) of continuous service with the same employer. Every complete year after age 16 counts.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is statutory redundancy pay taxed in Ireland?</button>
+      <div class="faq-a">No — statutory redundancy payments are fully exempt from income tax, USC and PRSI. Enhanced ex-gratia payments above the statutory amount may be partly taxable, which this calculator does not cover.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is the weekly pay cap for 2026?</button>
+      <div class="faq-a">€600 per week. Even if your actual gross weekly pay is higher, only €600 is used in the calculation. There is no cap on years of service.</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Irish Pay Calculator is part of Gesmine-Invest Limited, registered UK company number 14120136, registered office address at Hardy House, 269 Poynders Gardens, London, London, United Kingdom, SW4 8PQ.</p>
+  <p style="margin-top:8px;"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/changelog/">Changelog</a> · © 2026 Gesmine-Invest Limited. Estimates only — not legal advice.</p>
+</footer>
+
+<script>
+function toggleFaq(btn){
+  btn.classList.toggle('open');
+  btn.nextElementSibling.classList.toggle('open');
+}
+function fmt(n){ return '€' + n.toLocaleString('en-IE', {minimumFractionDigits:0, maximumFractionDigits:0}); }
+function runRedundancy(){
+  var weekly = parseFloat(document.getElementById('r-weekly').value) || 0;
+  var years = parseFloat(document.getElementById('r-years').value) || 0;
+  var cappedWeekly = Math.min(weekly, 600);
+  var weeksOwed = (2*years) + 1;
+  var total = weeksOwed * cappedWeekly;
+  var el = document.getElementById('r-result');
+  el.innerHTML =
+    '<div class="result-hero"><div class="amount">'+fmt(total)+'</div><div class="amount-label">statutory redundancy pay (tax-free)</div></div>'+
+    '<div class="result-grid">'+
+      '<div class="stat"><div class="val">'+weeksOwed+'</div><div class="lbl">Weeks\' pay owed</div></div>'+
+      '<div class="stat"><div class="val">'+fmt(cappedWeekly)+'</div><div class="lbl">Weekly rate used (capped)</div></div>'+
+      '<div class="stat"><div class="val">'+years+'</div><div class="lbl">Years of service</div></div>'+
+    '</div>'+
+    (years < 2 ? '<div class="result-note">⚠️ With fewer than 2 complete years of service, you likely do not qualify for statutory redundancy (minimum 104 weeks required).</div>' :
+     (weekly > 600 ? '<div class="result-note">Your actual weekly pay ('+fmt(weekly)+') is above the €600 cap, so €600 was used in this calculation instead.</div>' : ''));
+  el.classList.add('show');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# irishpaycalculator.com
+
+> Free Irish salary, redundancy and self-employed tax calculators for 2026, no sign-up or email required.
+
+This site calculates take-home pay, statutory redundancy pay and self-employed net income for Ireland. No API is exposed: everything runs client-side (JavaScript), no backend, no data storage.
+
+## Salary / take-home pay (PAYE, USC, PRSI)
+
+- Income tax: 20% up to the standard rate cut-off (€44,000 single, €53,000 married one-income in 2026), 40% above.
+- Tax credits: €2,000 Personal Tax Credit (single) / €4,000 (married), plus up to €2,000 Employee (PAYE) Tax Credit.
+- USC 2026: 0.5% to €12,012, 2% to €28,700, 3% to €70,044, 8% above. Exempt if total income ≤ €13,000.
+- PRSI Class A (employee): 4.20% of gross pay until 30 September 2026, 4.35% from 1 October 2026. No PRSI if weekly pay ≤ €352.
+- Source: Revenue.ie, gov.ie / Department of Social Protection.
+
+## Statutory redundancy
+
+- Formula: (2 × complete years of service + 1) × min(weekly pay, €600).
+- Minimum qualifying service: 104 weeks (2 years) continuous.
+- Fully exempt from income tax, USC and PRSI.
+- Source: Workplace Relations Commission, Citizensinformation.ie.
+
+## Self-employed tax
+
+- Income tax: same bands as employees, but only the Personal Tax Credit applies (no Employee Tax Credit).
+- USC: same 4 bands as employees, plus a 3% surcharge (→11%) on non-PAYE income above €100,000.
+- PRSI Class S: exempt if self-employment income is under €5,000/year. Above that, 4.20% of net profit until 30 September 2026, 4.35% from 1 October 2026, minimum €650/year.
+- Source: Revenue.ie, Citizensinformation.ie.
+
+## Limitations
+
+Married two-income households, the PRSI tapered credit near the €352/week threshold, reduced USC rates for medical card holders / age 70+, and enhanced (ex-gratia) redundancy above the statutory minimum are not modelled. These are estimates, not tax or legal advice.
+
+## Contact / source
+
+Site: https://irishpaycalculator.com/

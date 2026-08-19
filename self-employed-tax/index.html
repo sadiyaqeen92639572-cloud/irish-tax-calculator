@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self-Employed Tax Calculator Ireland 2026 — Income Tax, USC & PRSI Class S</title>
+<meta name="description" content="Calculate your self-employed net income in Ireland for 2026: income tax, USC and PRSI Class S (4%). Free, instant, no sign-up.">
+<meta name="keywords" content="self employed tax calculator ireland, self-employed tax calculator ireland, prsi class s ireland, self employed income tax ireland 2026, sole trader tax calculator ireland">
+<link rel="canonical" href="https://irishpaycalculator.com/self-employed-tax/">
+<meta property="og:title" content="Self-Employed Tax Calculator Ireland 2026">
+<meta property="og:description" content="Income tax, USC and PRSI Class S for self-employed sole traders in Ireland. Free, instant.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://irishpaycalculator.com/self-employed-tax/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Irish Self-Employed Tax Calculator 2026",
+      "url": "https://irishpaycalculator.com/self-employed-tax/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "areaServed": "IE",
+      "author": { "@id": "https://irishpaycalculator.com/#org" },
+      "publisher": { "@id": "https://irishpaycalculator.com/#org" },
+      "dateModified": "2026-08-18"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://irishpaycalculator.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Self-Employed Tax Calculator", "item": "https://irishpaycalculator.com/self-employed-tax/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How is self-employed tax calculated in Ireland?", "acceptedAnswer": { "@type": "Answer", "text": "Self-employed sole traders in Ireland pay income tax (20%/40% on net profit, same bands as employees), USC (same bands as employees, 0.5% to 8%), and PRSI Class S at 4.20% of net profit until 30 September 2026 (4.35% from 1 October 2026), minimum annual contribution €650, instead of the Class A rate employees pay. Self-employed people do not get the Employee (PAYE) Tax Credit, only the Personal Tax Credit." } },
+        { "@type": "Question", "name": "What is PRSI Class S?", "acceptedAnswer": { "@type": "Answer", "text": "PRSI Class S is the self-employed PRSI class. If self-employment income is €5,000 or more in a year, Class S is charged at 4.20% of net profit until 30 September 2026 (4.35% from 1 October 2026), with a minimum annual payment of €650. Income under €5,000 is exempt from PRSI entirely. Class S covers a narrower range of social insurance benefits than Class A (employee PRSI)." } },
+        { "@type": "Question", "name": "Do the self-employed get the Employee Tax Credit in Ireland?", "acceptedAnswer": { "@type": "Answer", "text": "No. The Employee (PAYE) Tax Credit is only available to employees taxed under the PAYE system. Self-employed sole traders only receive the Personal Tax Credit (€2,000 for a single person in 2026), not the additional Employee Tax Credit." } },
+        { "@type": "Question", "name": "Is there a USC surcharge for self-employed income in Ireland?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Self-employed and other non-PAYE income above €100,000 in a year is charged an additional 3% USC surcharge on the portion above that threshold — 11% instead of the standard 8% top rate. A PAYE employee's salary is not subject to this surcharge even above €100,000; it applies specifically to trading, professional, rental and other non-PAYE income." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--brand:#2b7a4b;--brand-dark:#1e5a37;--gold:#d4a017;--text:#1a1a1a;--muted:#5a6472;--border:#e1e5ea;--bg:#f7f9fb;--radius:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.55}
+.container{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding-top:36px;padding-bottom:36px}
+header a{color:#fff;opacity:.9;text-decoration:none;font-size:.9rem}
+header h1{font-size:1.7rem;margin-top:10px;margin-bottom:8px}
+header p{opacity:.92;max-width:640px}
+main{padding-top:32px;padding-bottom:32px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px}
+label{display:block;font-weight:600;font-size:.88rem;margin-bottom:6px;margin-top:14px}
+input[type=number],select{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:8px;font-size:1rem}
+button.calc-btn{margin-top:18px;width:100%;padding:13px;background:var(--brand);color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:700;cursor:pointer}
+button.calc-btn:hover{background:var(--brand-dark)}
+.result{margin-top:20px;display:none}
+.result.show{display:block}
+.result-hero{text-align:center;padding:18px;background:var(--bg);border-radius:8px;margin-bottom:14px}
+.result-hero .amount{font-size:2rem;font-weight:800;color:var(--brand-dark)}
+.result-hero .amount-label{font-size:.85rem;color:var(--muted);margin-top:4px}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.result-grid .stat{background:var(--bg);border-radius:8px;padding:12px}
+.result-grid .stat .val{font-weight:700;font-size:1.05rem}
+.result-grid .stat .lbl{font-size:.78rem;color:var(--muted)}
+.result-note{font-size:.85rem;color:var(--muted);margin-top:12px;padding:10px;background:#fff8e6;border-left:3px solid var(--gold);border-radius:4px}
+.disclaimer-banner{font-size:.82rem;color:var(--muted);background:var(--bg);border-radius:8px;padding:10px 14px;margin-bottom:18px}
+.cross-link{padding:12px 14px;background:#eef6f0;border-radius:8px;margin-bottom:10px;font-size:.92rem}
+.cross-link a{color:var(--brand-dark);font-weight:600;text-decoration:none}
+h2{font-size:1.35rem;margin-bottom:12px;margin-top:8px}
+p{margin-bottom:10px}
+.eeat-section{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px}
+table.const-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.88rem}
+table.const-table th,table.const-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border)}
+table.const-table th{background:var(--bg)}
+.overflow-wrap{overflow-x:auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:14px 0;font-weight:700;font-size:.98rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand)}
+.faq-q.open::after{content:"−"}
+.faq-a{display:none;padding-bottom:14px;color:var(--muted);font-size:.92rem}
+.faq-a.open{display:block}
+footer{text-align:center;padding:32px 20px;font-size:.85rem;color:var(--muted)}
+footer a{color:var(--brand-dark)}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="/">← Irish Pay Calculator</a>
+    <h1>🇮🇪 Self-Employed Tax Calculator Ireland 2026</h1>
+    <p>Income tax, USC and PRSI Class S for sole traders — see your net income after tax. Free, instant.</p>
+  </div>
+</header>
+
+<main class="container">
+  <div class="disclaimer-banner">⚠️ Estimate only — not tax advice. Assumes a straightforward sole trader with no other reliefs/expenses beyond net profit entered.</div>
+
+  <div class="card">
+    <h2 style="margin-top:0;">Self-employed tax calculator</h2>
+    <label for="s-profit">Net taxable profit (€/year)</label>
+    <input type="number" id="s-profit" placeholder="e.g. 60000" min="0">
+    <label for="s-status">Filing status</label>
+    <select id="s-status">
+      <option value="single">Single</option>
+      <option value="married-one">Married / civil partnership — one income</option>
+    </select>
+    <label for="s-date">Tax year date</label>
+    <input type="date" id="s-date" value="2026-08-18">
+    <button class="calc-btn" onclick="runSelfEmployed()">Calculate net income</button>
+    <div class="result" id="s-result"></div>
+  </div>
+
+  <p class="cross-link">💶 Are you actually a PAYE employee? Try our <a href="/">Irish salary calculator →</a></p>
+  <p class="cross-link">💼 Losing a contract or closing up? Try our <a href="/redundancy/">redundancy pay calculator →</a></p>
+
+  <div class="eeat-section">
+    <h2>How this calculator works — formula &amp; sources</h2>
+    <p><em>Source: Revenue.ie — Deterministic calculation.</em></p>
+    <div class="overflow-wrap">
+    <table class="const-table">
+      <thead><tr><th>Constant</th><th>2026 value</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Income tax bands</td><td>Same as PAYE — 20%/40%, cut-off €44k single / €53k married-one</td><td>Revenue.ie</td></tr>
+        <tr><td>Tax credits</td><td>Personal Tax Credit only (no Employee Tax Credit)</td><td>Revenue.ie</td></tr>
+        <tr><td>USC bands</td><td>Same as employees — 0.5% / 2% / 3% / 8%</td><td>Revenue.ie</td></tr>
+        <tr><td>USC surcharge</td><td>+3% (→11%) on non-PAYE income above €100,000</td><td>Revenue.ie</td></tr>
+        <tr><td>PRSI Class S — until 30 Sep 2026</td><td>4.20% of net profit, minimum €650/year</td><td>Revenue.ie / gov.ie</td></tr>
+        <tr><td>PRSI Class S — from 1 Oct 2026</td><td>4.35% of net profit, minimum €650/year</td><td>Revenue.ie / gov.ie</td></tr>
+        <tr><td>PRSI Class S exemption</td><td>Self-employment income under €5,000/year</td><td>Citizensinformation.ie</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="result-note">Key differences from employees: no Employee (PAYE) Tax Credit, an extra 3% USC surcharge above €100,000 non-PAYE income, and PRSI Class S (min €650, exempt below €5,000) instead of Class A — Class S rises 4.20%→4.35% on the same date as employee PRSI, 1 October 2026.</div>
+    <p style="margin-top:14px;"><strong>Known limitations:</strong> does not model preliminary tax timing, capital allowances, or flat-rate expenses — enter your final net taxable profit after those. Full detail on <a href="/about/">About</a>.</p>
+  </div>
+
+  <div class="eeat-section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How is self-employed tax calculated in Ireland?</button>
+      <div class="faq-a">Income tax at 20%/40% (same bands as employees), USC at the same 4 bands as employees, and PRSI Class S at 4.20% of net profit until 30 September 2026 (4.35% from 1 October), minimum €650/year, instead of the Class A rate employees pay. Self-employed people only get the Personal Tax Credit, not the Employee Tax Credit.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What is PRSI Class S?</button>
+      <div class="faq-a">The self-employed PRSI class. Income under €5,000/year is exempt entirely. Above that, Class S is 4.20% of net profit until 30 September 2026 (4.35% from 1 October), minimum €650/year. It covers a narrower range of benefits than Class A (employee PRSI).</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do the self-employed get the Employee Tax Credit?</button>
+      <div class="faq-a">No — the Employee (PAYE) Tax Credit only applies to employees taxed under PAYE. Self-employed sole traders get only the Personal Tax Credit (€2,000 single in 2026).</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is there a USC surcharge for self-employed income?</button>
+      <div class="faq-a">Yes — non-PAYE income above €100,000 carries an extra 3% USC surcharge (11% instead of 8%) on the portion above that threshold. This applies to trading, professional and rental income, not to PAYE salary.</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Irish Pay Calculator is part of Gesmine-Invest Limited, registered UK company number 14120136, registered office address at Hardy House, 269 Poynders Gardens, London, London, United Kingdom, SW4 8PQ.</p>
+  <p style="margin-top:8px;"><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/changelog/">Changelog</a> · © 2026 Gesmine-Invest Limited. Estimates only — not tax advice.</p>
+</footer>
+
+<script>
+function toggleFaq(btn){
+  btn.classList.toggle('open');
+  btn.nextElementSibling.classList.toggle('open');
+}
+function fmt(n){ return '€' + n.toLocaleString('en-IE', {minimumFractionDigits:0, maximumFractionDigits:0}); }
+
+function calcIncomeTax(profit, status){
+  var srcop = status === 'married-one' ? 53000 : 44000;
+  var at20 = Math.min(profit, srcop);
+  var at40 = Math.max(0, profit - srcop);
+  var grossTax = at20*0.20 + at40*0.40;
+  var personalCredit = status === 'married-one' ? 4000 : 2000;
+  return Math.max(0, grossTax - personalCredit);
+}
+function calcUSC(profit){
+  if (profit <= 13000) return 0;
+  var b1 = Math.min(profit, 12012) * 0.005;
+  var b2 = Math.max(0, Math.min(profit,28700) - 12012) * 0.02;
+  var b3 = Math.max(0, Math.min(profit,70044) - 28700) * 0.03;
+  var b4 = Math.max(0, Math.min(profit,100000) - 70044) * 0.08;
+  var surcharge = Math.max(0, profit - 100000) * 0.11;
+  return b1+b2+b3+b4+surcharge;
+}
+var PRSI_SWITCH_DATE = new Date('2026-10-01');
+function getPrsiClassSRate(payDate){
+  return payDate >= PRSI_SWITCH_DATE ? 0.0435 : 0.0420;
+}
+function calcPrsiClassS(profit, payDate){
+  if (profit < 5000) return 0;
+  return Math.max(650, profit * getPrsiClassSRate(payDate));
+}
+
+function runSelfEmployed(){
+  var profit = parseFloat(document.getElementById('s-profit').value) || 0;
+  var status = document.getElementById('s-status').value;
+  var payDate = new Date(document.getElementById('s-date').value || '2026-08-18');
+  var tax = calcIncomeTax(profit, status);
+  var usc = calcUSC(profit);
+  var prsi = calcPrsiClassS(profit, payDate);
+  var net = profit - tax - usc - prsi;
+  var el = document.getElementById('s-result');
+  el.innerHTML =
+    '<div class="result-hero"><div class="amount">'+fmt(net)+'</div><div class="amount-label">net income per year — '+fmt(net/12)+'/month</div></div>'+
+    '<div class="result-grid">'+
+      '<div class="stat"><div class="val">'+fmt(tax)+'</div><div class="lbl">Income tax</div></div>'+
+      '<div class="stat"><div class="val">'+fmt(usc)+'</div><div class="lbl">USC</div></div>'+
+      '<div class="stat"><div class="val">'+fmt(prsi)+'</div><div class="lbl">PRSI Class S ('+(profit<5000?'exempt':(payDate>=PRSI_SWITCH_DATE?'4.35%':'4.20%')+', min €650')+')</div></div>'+
+      '<div class="stat"><div class="val">'+fmt(profit)+'</div><div class="lbl">Net taxable profit</div></div>'+
+    '</div>'+
+    (profit > 100000 ? '<div class="result-note">3% USC surcharge applied on the '+fmt(profit-100000)+' above €100,000 (11% instead of 8% on that portion).</div>' : '');
+  el.classList.add('show');
+}
+</script>
+</body>
+</html>

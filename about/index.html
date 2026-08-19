@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Irish Pay Calculator</title>
+<meta name="description" content="How Irish Pay Calculator sources and verifies its PAYE, USC, PRSI and redundancy pay formulas for 2026.">
+<link rel="canonical" href="https://irishpaycalculator.com/about/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About Irish Pay Calculator",
+  "url": "https://irishpaycalculator.com/about/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Irish Pay Calculator",
+    "legalName": "Gesmine-Invest Limited",
+    "identifier": { "@type": "PropertyValue", "name": "UK Company Number", "value": "14120136" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hardy House, 269 Poynders Gardens",
+      "addressLocality": "London",
+      "postalCode": "SW4 8PQ",
+      "addressCountry": "GB"
+    }
+  }
+}
+</script>
+<style>
+:root{--brand:#2b7a4b;--brand-dark:#1e5a37;--text:#1a1a1a;--muted:#5a6472;--border:#e1e5ea;--bg:#f7f9fb;--radius:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+.container{max-width:760px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;padding-top:36px;padding-bottom:36px}
+header a{color:#fff;opacity:.9;text-decoration:none;font-size:.9rem}
+header h1{font-size:1.6rem;margin-top:10px}
+main{padding-top:28px;padding-bottom:32px}
+h2{font-size:1.2rem;margin-top:24px;margin-bottom:10px}
+p,li{margin-bottom:10px;color:var(--text)}
+ol,ul{padding-left:20px;margin-bottom:14px}
+.box{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:16px}
+footer{text-align:center;padding:32px 20px;font-size:.85rem;color:var(--muted)}
+footer a{color:var(--brand-dark)}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="/">← Irish Pay Calculator</a>
+    <h1>🇮🇪 About this site</h1>
+  </div>
+</header>
+<main class="container">
+  <div class="box">
+    <h2 style="margin-top:0;">What this is</h2>
+    <p>Irish Pay Calculator is an independent, free set of calculators covering take-home pay, statutory redundancy and self-employed tax for Ireland, built on 2026 Revenue.ie, gov.ie and Workplace Relations Commission figures. Nothing you enter is sent to a server — every calculation runs in your browser.</p>
+  </div>
+
+  <div class="box">
+    <h2 style="margin-top:0;">How we verify the figures</h2>
+    <ol>
+      <li>Identify the exact figure from the primary source (Revenue.ie for PAYE/USC/PRSI bands and credits, gov.ie/Dept. of Social Protection for PRSI rates and the redundancy weekly cap, the Workplace Relations Commission for the statutory redundancy formula).</li>
+      <li>Transcribe the exact figure — no rounding beyond what the source itself uses.</li>
+      <li>Run a worked test scenario against the figure to confirm the calculator output matches a manual calculation.</li>
+      <li>Log the verification date, shown in the <a href="/changelog/">changelog</a> and in each page's methodology section.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2 style="margin-top:0;">What this calculator does not cover</h2>
+    <ul>
+      <li>Married two-income households (only single and married-one-income filing status are modelled).</li>
+      <li>The PRSI tapered credit that applies just above the €352/week threshold.</li>
+      <li>Reduced USC rates for medical card holders and people aged 70+.</li>
+      <li>Enhanced (ex-gratia) redundancy payments above the statutory minimum, or their tax treatment.</li>
+      <li>Preliminary tax timing, capital allowances or flat-rate expenses for the self-employed.</li>
+    </ul>
+    <p>We do not employ or claim review by a licensed accountant or tax advisor. For anything beyond a quick estimate, consult Revenue.ie directly or a qualified professional.</p>
+  </div>
+
+  <div class="box">
+    <h2 style="margin-top:0;">Contact</h2>
+    <p>Irish Pay Calculator is part of Gesmine-Invest Limited, registered UK company number 14120136, registered office address at Hardy House, 269 Poynders Gardens, London, London, United Kingdom, SW4 8PQ.</p>
+    <p>Contact: <a href="mailto:contact@irishpaycalculator.com">contact@irishpaycalculator.com</a></p>
+  </div>
+</main>
+<footer>
+  <p><a href="/about/">About</a> · <a href="/privacy/">Privacy</a> · <a href="/changelog/">Changelog</a> · © 2026 Gesmine-Invest Limited. Estimates only — not tax/legal advice.</p>
+  <p style="margin-top:8px;"><a href="/">← Back to calculator</a></p>
+</footer>
+</body>
+</html>
